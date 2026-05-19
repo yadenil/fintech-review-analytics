@@ -76,9 +76,9 @@ REVIEW_COLUMNS = [
 
 # Database config (for Task 3)
 DB_CONFIG = {
-    "host": os.getenv("DB_HOST", "localhost"),
-    "port": int(os.getenv("DB_PORT", 5432)),
-    "database": os.getenv("DB_NAME", "bank_reviews"),
-    "user": os.getenv("DB_USER", "postgres"),
-    "password": os.getenv("DB_PASSWORD", "password"),
+    "host": "localhost",
+    "port": 5432,
+    "database": "bank_reviews",
+    "user": "yadeni",
+    "password": "123456",
 }
